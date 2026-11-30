@@ -42,7 +42,7 @@ body[data-group=orders]{--accent:#d9730d;--accent-ink:#a4520a;--accent-soft:#fdf
 #work-flow button.passed i{background:color-mix(in srgb,var(--c) 22%,#fff)}
 
 /* 공식 규모: 인쇄·영상 비율 막대 */
-.official-volume{position:relative;flex-wrap:wrap}
+.official-volume{position:relative;flex-wrap:wrap;align-content:flex-start;height:auto!important;min-height:0!important;row-gap:8px!important}
 .official-volume .tf-split .legend{display:flex!important;flex-direction:row!important;gap:16px;margin-top:6px}
 .official-volume>.tf-split{grid-column:1/-1;display:block!important;flex:1 0 100%;width:100%;margin-top:4px;padding:0;border:0}
 .official-volume .tf-split .bar{width:100%}

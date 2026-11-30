@@ -69,4 +69,7 @@ const prevOnepage=renderOnepage;renderOnepage=function(){prevOnepage();decorateH
 const prevCommit=typeof commit==='function'?commit:null;
 if(prevCommit)commit=function(next){const r=prevCommit(next);try{renderFlow()}catch{}return r};
 renderFlow();decorateHome();decorateVolume();
+// 메뉴 바로가기 주소: ?view=planner | commands | orders | routes
+const qv=new URLSearchParams(location.search).get('view');
+if(['home','planner','commands','orders','routes'].includes(qv))navigate(qv);
 })();
